@@ -10,7 +10,7 @@ This is a simple notes app built with React and Django.
 ## Installation
 1. Clone the repository
 ```
-git clone https://github.com/LondheShubham153/django-notes-app.git
+git clone https://github.com/ArunPatidar1267/Django-for-CI-CD.git
 ```
 
 2. Build the app
@@ -32,4 +32,4 @@ Install Nginx reverse proxy to make this application available
 =======
 # Django-for-CI-CD
 This project is established CI/CD pipeline by Jenkins
->>>>>>> a6c21700eac9cdea8a6161e39e192140f772ad45
+
